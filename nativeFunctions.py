@@ -1,0 +1,26 @@
+#IMPORTS
+import os
+from qgis.core import QgsVectorLayer, QgsCoordinateReferenceSystem, QgsField, QgsVectorFileWriter, QgsCoordinateTransformContext
+from qgis.PyQt.QtCore import QVariant
+import processing
+from processing.core.Processing import Processing
+from qgis.core import QgsRasterLayer, QgsProject
+from qgis.analysis import QgsRasterCalculatorEntry, QgsRasterCalculator
+from osgeo import gdal
+import pandas as pd
+import matplotlib.pyplot as plt
+from qgis.core import edit, QgsVectorDataProvider, QgsVariantUtils
+
+#Starting processing
+Processing.initialize()
+
+#------------DEFINE YOUR FUNCTIONS BELOW-----------
+
+#YOUR FUNCTION: Define your function here
+def exampleFunction(exampleThingToPrint):
+
+    print(exampleThingToPrint)
+    return exampleThingToPrint
+
+#--------------------------------------------------
+
